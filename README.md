@@ -1,2 +1,2 @@
-# username.github.io
+# McTanz08.github.io
 Website info server Minecraft
